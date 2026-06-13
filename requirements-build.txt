@@ -1,0 +1,5 @@
+# Dependencies for building the single-file Windows .exe with PyInstaller.
+# Install into a CLEAN pip venv (not a conda base env, which pulls in MKL and
+# balloons the binary to ~250 MB). Includes the runtime deps plus PyInstaller.
+-r requirements.txt
+pyinstaller>=6.0

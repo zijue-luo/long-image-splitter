@@ -1,0 +1,33 @@
+# User runtime state (written by the GUI on close — not for version control)
+config.json
+
+# Personal test photos — DO NOT publish (real faces, ~100 MB, privacy)
+Test Samples/
+
+# Analysis / scratch work (local only)
+_analysis/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-build/
+venv/
+env/
+.buildenv/
+
+# PyInstaller build output (the .exe is published as a Release asset, not committed)
+build/
+dist/
+
+# OS / editor / tooling
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+
+# Output produced by the splitter
+*_split/
+_processed_long_images/
