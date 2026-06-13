@@ -10,7 +10,7 @@ It detects the cut lines for you, lets you review and tweak them by mouse, and
 saves each piece at the exact original format, resolution and dimensions.
 
 > Keywords: split long image · unstitch photos · photo collage splitter ·
-> split stitched / combined photos · lossless JPEG crop · 长图拆分 · 拼图拆分
+> split stitched / combined photos · lossless JPEG crop · split long image · unstitch photos
 
 ## Download (Windows, no install)
 
